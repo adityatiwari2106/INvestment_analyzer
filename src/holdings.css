@@ -1,0 +1,40 @@
+.delete-head,
+.action-cell {
+  width: 38px;
+  padding-left: 4px !important;
+  padding-right: 12px !important;
+}
+
+.action-cell { vertical-align: middle; }
+
+.delete-holding {
+  width: 27px;
+  height: 27px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff0ef;
+  color: #d46861;
+  display: inline-grid;
+  place-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .15s, background .15s;
+}
+
+.table-scroll tbody tr:hover .delete-holding,
+.table-scroll tbody tr:focus-within .delete-holding,
+.delete-holding:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.delete-holding:hover { background: #ffe2e0; }
+.delete-holding:focus-visible { outline: 2px solid #d46861; outline-offset: 2px; }
+
+@media (hover: none) {
+  .delete-holding { opacity: 1; pointer-events: auto; }
+}
+
+.quote-inline { display: block; margin-top: 3px; color: #ce8142; font-size: 8px; font-style: normal; }
+.quote-unavailable { color: #b47746; font-size: 8px; }
+.logout-button{border:0;background:transparent;padding:5px;color:#8b91a0;display:grid;place-items:center;border-radius:5px}.logout-button:hover{background:#f3f4f7;color:#536af1}@media(max-width:920px){.logout-button{display:none}}
